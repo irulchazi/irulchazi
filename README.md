@@ -1,20 +1,14 @@
 ### Hi there, Chairul here 👋
--  I’m currently working on AI Team, assisting about data & infrastructure on day-to-day basis.
--  I’m currently learning about cloud infrastructure, machine learning, big data processing and related tools.
--  I'm working on my own website (doesn't have any content yet) [pandora doc](https://irulchazi.github.io), and some side project.
--  You can reach me via irulchazi@gmail.com (e-mail) or [@irulchazi](https://t.me/irulchazi) (telegram)
 
-<!--
-**irulchazi/irulchazi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Engineer and technology enthusiast with 6+ years of experience building data platforms, cloud infrastructure, and reliable software solutions.
 
-Here are some ideas to get you started:
+- 💻 I work at the intersection of data engineering, cloud infrastructure, software engineering, and AI.
+- ☁️ I'm passionate about building scalable, cloud-native systems with a cloud-agnostic mindset.
+- 🛠️ I enjoy turning complex problems into practical solutions, experimenting with new technologies, and building side projects.
+- 🤖 I'm currently exploring AI-powered applications, agentic workflows, and modern data architectures.
+- 🚀 I'm building [TrainMesh](https://github.com/irulchazi/trainmesh), a personal training data platform that brings together my interests in technology and endurance sports.
+- 🏃 Outside of tech, I'm a marathoner, recreational cyclist, and an enthusiast of sports analytics.
+- 🌐 Learn more about me on my [personal website](https://irulchazi.github.io/).
+- 📫 Reach me at [irulchazi@proton.me](mailto:irulchazi@proton.me) or connect with me on [LinkedIn](https://www.linkedin.com/in/irulchazi/).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Always curious. Always learning. Always building.*
